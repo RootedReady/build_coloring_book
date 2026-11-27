@@ -35,7 +35,7 @@
       "version": "2.0.0",
       "required": true,
       "wheel": "et_xmlfile-2.0.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/package/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
+      "url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/packages/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
     },		
     {
       "name": "openpyxl",
@@ -440,7 +440,6 @@
       ]
     },
     "install_location": "bin/"
-  }
->>>>>>> f4adcca6c7da46d4500a9bf46588c91cc5abd0d3
->>>>>>> Stashed changes
+    }
+  ]
 }
