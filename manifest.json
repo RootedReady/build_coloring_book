@@ -35,7 +35,7 @@
       "version": "2.0.0",
       "required": true,
       "wheel": "et_xmlfile-2.0.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/build_word_search_book/raw/refs/heads/main/packages/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
+      "url": "https://github.com/RootedReady/build_word_search_book/raw/refs/heads/main/package/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
     },		
     {
       "name": "openpyxl",
