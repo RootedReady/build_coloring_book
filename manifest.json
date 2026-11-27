@@ -11,7 +11,7 @@
       "required": true,
       "arch_specific": true,
       "wheel": "reportlab-4.4.4-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/packages/reportlab/reportlab-4.4.4-py3-none-any.whl",
+      "url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/packages/reportlab/reportlab-4.4.4-py3-none-any.whl"
     },
     {
       "name": "pillow",
