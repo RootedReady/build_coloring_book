@@ -3,7 +3,7 @@
   "app": "Rooted Ready Coloring Book Creator",
   "version": "1.0.0",
   "python_version": "3.12",
-  "icon_url": "https://github.com/RootedReady/ebook_formatter/raw/refs/heads/main/assets/app_icon.ico",
+  "icon_url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/assets/app_icon.ico",
   "dependencies": [
     {
       "name": "reportlab",
@@ -35,14 +35,14 @@
       "version": "2.0.0",
       "required": true,
       "wheel": "et_xmlfile-2.0.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/build_word_search_book/raw/refs/heads/main/package/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
+      "url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/package/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
     },		
     {
       "name": "openpyxl",
       "version": "3.1.2",
       "required": true,
       "wheel": "openpyxl-3.1.2-py2.py3-none-any.whl",
-      "url": "https://github.com/RootedReady/build_word_search_book/raw/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl"
+      "url": "https://github.com/RootedReady/build_coloring_book/raw/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl"
     },
     {
       "name": "svglib",
@@ -81,7 +81,7 @@
     "required_for": ["svglib", "cairosvg", "cairocffi"],
     "optional": true,
     "x64": {
-      "base_url": "https://github.com/RootedReady/build_word_search_book/raw/main/runtime/x64/",
+      "base_url": "https://github.com/RootedReady/build_coloring_book/raw/main/runtime/x64/",
       "files": [
         "libcairo-2.dll",
         "libcairo-gobject-2.dll",
@@ -94,7 +94,7 @@
       ]
     },
     "x86": {
-      "base_url": "https://github.com/RootedReady/build_word_search_book/raw/main/runtime/x86/",
+      "base_url": "https://github.com/RootedReady/build_coloring_book/raw/main/runtime/x86/",
       "files": [
         "libcairo-2.dll",
         "libcairo-gobject-2.dll",
@@ -115,7 +115,7 @@
   "app": "Rooted Ready Coloring Book Creator",
   "version": "1.0.0",
   "python_version": "3.12",
-  "icon_url": "https://github.com/RootedReady/ebook_formatter/raw/refs/heads/main/assets/app_icon.ico",
+  "icon_url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/assets/app_icon.ico",
   "dependencies": [
     {
       "name": "reportlab",
@@ -147,14 +147,14 @@
       "version": "2.0.0",
       "required": true,
       "wheel": "et_xmlfile-2.0.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/build_word_search_book/raw/refs/heads/main/packages/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
+      "url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/packages/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
     },		
     {
       "name": "openpyxl",
       "version": "3.1.2",
       "required": true,
       "wheel": "openpyxl-3.1.2-py2.py3-none-any.whl",
-      "url": "https://github.com/RootedReady/build_word_search_book/raw/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl"
+      "url": "https://github.com/RootedReady/build_coloring_book/raw/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl"
     },
     {
       "name": "svglib",
@@ -193,7 +193,7 @@
     "required_for": ["svglib", "cairosvg", "cairocffi"],
     "optional": true,
     "x64": {
-      "base_url": "https://github.com/RootedReady/build_word_search_book/raw/main/runtime/x64/",
+      "base_url": "https://github.com/RootedReady/build_coloring_book/raw/main/runtime/x64/",
       "files": [
         "libcairo-2.dll",
         "libcairo-gobject-2.dll",
@@ -206,7 +206,7 @@
       ]
     },
     "x86": {
-      "base_url": "https://github.com/RootedReady/build_word_search_book/raw/main/runtime/x86/",
+      "base_url": "https://github.com/RootedReady/build_coloring_book/raw/main/runtime/x86/",
       "files": [
         "libcairo-2.dll",
         "libcairo-gobject-2.dll",
@@ -225,7 +225,7 @@
   "app": "Rooted Ready Coloring Book Creator",
   "version": "1.0.0",
   "python_version": "3.12",
-  "icon_url": "https://github.com/RootedReady/ebook_formatter/raw/refs/heads/main/assets/app_icon.ico",
+  "icon_url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/assets/app_icon.ico",
   "dependencies": [
     {
       "name": "reportlab",
@@ -257,14 +257,14 @@
       "version": "2.0.0",
       "required": true,
       "wheel": "et_xmlfile-2.0.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/build_word_search_book/raw/refs/heads/main/packages/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
+      "url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/packages/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
     },		
     {
       "name": "openpyxl",
       "version": "3.1.2",
       "required": true,
       "wheel": "openpyxl-3.1.2-py2.py3-none-any.whl",
-      "url": "https://github.com/RootedReady/build_word_search_book/raw/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl"
+      "url": "https://github.com/RootedReady/build_coloring_book/raw/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl"
     },
     {
       "name": "svglib",
@@ -303,7 +303,7 @@
     "required_for": ["svglib", "cairosvg", "cairocffi"],
     "optional": true,
     "x64": {
-      "base_url": "https://github.com/RootedReady/build_word_search_book/raw/main/runtime/x64/",
+      "base_url": "https://github.com/RootedReady/build_coloring_book/raw/main/runtime/x64/",
       "files": [
         "libcairo-2.dll",
         "libcairo-gobject-2.dll",
@@ -316,7 +316,7 @@
       ]
     },
     "x86": {
-      "base_url": "https://github.com/RootedReady/build_word_search_book/raw/main/runtime/x86/",
+      "base_url": "https://github.com/RootedReady/build_coloring_book/raw/main/runtime/x86/",
       "files": [
         "libcairo-2.dll",
         "libcairo-gobject-2.dll",
@@ -336,7 +336,7 @@
   "app": "Rooted Ready Coloring Book Creator",
   "version": "1.0.0",
   "python_version": "3.12",
-  "icon_url": "https://github.com/RootedReady/ebook_formatter/raw/refs/heads/main/assets/app_icon.ico",
+  "icon_url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/assets/app_icon.ico",
   "dependencies": [
     {
       "name": "reportlab",
@@ -368,14 +368,14 @@
       "version": "2.0.0",
       "required": true,
       "wheel": "et_xmlfile-2.0.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/build_word_search_book/raw/refs/heads/main/packages/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
+      "url": "https://github.com/RootedReady/build_coloring_book/raw/refs/heads/main/packages/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl"
     },		
     {
       "name": "openpyxl",
       "version": "3.1.2",
       "required": true,
       "wheel": "openpyxl-3.1.2-py2.py3-none-any.whl",
-      "url": "https://github.com/RootedReady/build_word_search_book/raw/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl"
+      "url": "https://github.com/RootedReady/build_coloring_book/raw/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl"
     },
     {
       "name": "svglib",
@@ -414,7 +414,7 @@
     "required_for": ["svglib", "cairosvg", "cairocffi"],
     "optional": true,
     "x64": {
-      "base_url": "https://github.com/RootedReady/build_word_search_book/raw/main/runtime/x64/",
+      "base_url": "https://github.com/RootedReady/build_coloring_book/raw/main/runtime/x64/",
       "files": [
         "libcairo-2.dll",
         "libcairo-gobject-2.dll",
@@ -427,7 +427,7 @@
       ]
     },
     "x86": {
-      "base_url": "https://github.com/RootedReady/build_word_search_book/raw/main/runtime/x86/",
+      "base_url": "https://github.com/RootedReady/build_coloring_book/raw/main/runtime/x86/",
       "files": [
         "libcairo-2.dll",
         "libcairo-gobject-2.dll",
